@@ -5,6 +5,12 @@ All notable changes to this content pack will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 2026-12-16
+### Added
+- USAID DEC Archive
+- Be Ready UK
+- Gardenology - A Complete Plant and Garden Encyclopedia 
+
 ## 2026-09-28
 ### Added
 - True Preppers
