@@ -5,6 +5,18 @@ All notable changes to this content pack will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 2026-12-16
+### Added
+- MDN Web Docs
+- Cloudflare Learning Center
+- A Complete iOS Jailbreaking Guide
+- OWASP Developer Guide
+- OWASP Top 10
+- OWASP Proactive Controls
+- OWASP Mobile App Security
+- OwASP Cheat Sheet Series
+- OWASP Web Security Testing
+
 ## 2026-09-17
 ### Added
 - Gentoowiki
