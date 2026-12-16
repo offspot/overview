@@ -10,6 +10,7 @@ and adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - USAID DEC Archive
 - Borden Institute textbooks of military medicine
 - Be Ready UK
+- Gardenology - A Complete Plant and Garden Encyclopedia
 
 ## 2026-09-28
 ### Added
