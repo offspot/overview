@@ -10,7 +10,9 @@ and adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Grimgrains
 - 100 rabbits
 - rabbit waves
-- 
+- Knots by Wikipedia
+- USAID DEC Archive
+
 ## 2026-12-16
 ### Added
 - USAID DEC Archive
