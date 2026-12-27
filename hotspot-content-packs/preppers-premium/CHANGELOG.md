@@ -10,6 +10,7 @@ and adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Grimgrains
 - 100 rabbits
 - rabbit waves
+- army publishing directorate
 
 ## 2026-12-16
 ### Added
